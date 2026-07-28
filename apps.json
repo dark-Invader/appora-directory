@@ -8,7 +8,7 @@
     },
     {
       "name": "Sip Calculator",
-      "package": "com.palasha.sipcalculator",
+      "package": "com.appora.sipcalculator",
       "icon": "https://github.com/dark-Invader/appora-directory/raw/main/icons/sip_calculator.png",
       "description": "SIP Calculator for mutual funds. Plan investments and track wealth growth"
     },
