@@ -32,7 +32,7 @@
     },
     {
       "name": "Percentage Calculator",
-      "package": "com.appora.percentagecalculatorView",
+      "package": "com.appora.percentagecalculator",
       "icon": "https://github.com/dark-Invader/appora-directory/raw/main/icons/percentage_calculator.png",
       "description": "Percentage, GST, Profit, Margin & Exam Calculator in one app.",
       "category": "Utility"
