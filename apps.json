@@ -31,6 +31,13 @@
       "description": "🎉 Beautiful New Year countdown widget for your home screen."
     },
     {
+      "name": "Percentage Calculator",
+      "package": "com.appora.percentagecalculatorView",
+      "icon": "https://github.com/dark-Invader/appora-directory/raw/main/icons/percentage_calculator.png",
+      "description": "Percentage, GST, Profit, Margin & Exam Calculator in one app.",
+      "category": "Utility"
+    },
+    {
       "name": "Battery Health Monitor",
       "package": "com.appora.batteryhealth",
       "icon": "https://raw.githubusercontent.com/dark-Invader/appora-directory/main/icons/battery_health_monitor.png",
