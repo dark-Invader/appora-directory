@@ -19,16 +19,16 @@
       "description": "Track days since or until events. Build streaks, goals, and stay motivated"
     },
     {
-      "name": "Streak Counter – Daily Habits",
-      "package": "com.appora.streakcounter",
-      "icon": "https://github.com/dark-Invader/appora-directory/raw/main/icons/streak-counter.png",
-      "description": "Track habits with a clean daily streak counter app."
-    },
-    {
       "name": "New Year Countdown Widget",
       "package": "com.appora.newyearwidget",
       "icon": "https://github.com/dark-Invader/appora-directory/raw/main/icons/new_year_widget.png",
       "description": "🎉 Beautiful New Year countdown widget for your home screen."
+    },
+    {
+      "name": "Streak Counter – Daily Habits",
+      "package": "com.appora.streakcounter",
+      "icon": "https://github.com/dark-Invader/appora-directory/raw/main/icons/streak-counter.png",
+      "description": "Track habits with a clean daily streak counter app."
     },
     {
       "name": "Percentage Calculator",
@@ -36,6 +36,12 @@
       "icon": "https://github.com/dark-Invader/appora-directory/raw/main/icons/percentage_calculator.png",
       "description": "Percentage, GST, Profit, Margin & Exam Calculator in one app.",
       "category": "Utility"
+    },
+    {
+      "name": "Valentine Love Countdown",
+      "package": "com.appora.valentine",
+      "icon": "https://github.com/dark-Invader/appora-directory/raw/main/icons/valentine.png",
+      "description": "Countdown to Valentine’s Day & celebrate every romantic moment ❤️"
     },
     {
       "name": "Battery Health Monitor",
@@ -120,12 +126,6 @@
       "package": "com.palasha.finutil",
       "icon": "https://github.com/dark-Invader/appora-directory/raw/main/icons/fin_util.png",
       "description": "All-in-one finance tools – EMI, SIP, and personal finance calculators."
-    },
-    {
-      "name": "Valentine Love Countdown",
-      "package": "com.appora.valentine",
-      "icon": "https://github.com/dark-Invader/appora-directory/raw/main/icons/valentine.png",
-      "description": "Countdown to Valentine’s Day & celebrate every romantic moment ❤️"
     },
     {
       "name": "Jumper Boy",
