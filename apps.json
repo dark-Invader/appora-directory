@@ -7,12 +7,6 @@
       "description": "🎉 Beautiful New Year countdown widget for your home screen."
     },
     {
-      "name": "Life Snapshot – My Life So Far",
-      "package": "com.appora.lifegrowthtracker",
-      "icon": "https://github.com/dark-Invader/appora-directory/raw/main/icons/life-tracker.png",
-      "description": "A quiet snapshot of your life so far."
-    },
-    {
       "name": "Sip Calculator",
       "package": "com.appora.sipcalculator",
       "icon": "https://github.com/dark-Invader/appora-directory/raw/main/icons/sip_calculator.png",
@@ -74,40 +68,11 @@
       "icon": "https://github.com/dark-Invader/appora-directory/raw/main/icons/aarti-sangrah.png",
       "description": "Aarti Sangrah Hindi with Hanuman Chalisa, Ganesh Aarti, Durga Aarti & more."
     },
-    {
-      "name": "Image to PDF Converter",
-      "package": "com.appora.imagetopdf",
-      "icon": "https://github.com/dark-Invader/appora-directory/raw/main/icons/image-to-pdf.png",
-      "description": "Convert images to PDF instantly. Create PDF from photos, JPG & PNG files"
-    },
-    {
-      "name": "Tic Tac Toe – 2 Player Game",
-      "package": "com.appora.tictactoe",
-      "icon": "https://github.com/dark-Invader/appora-directory/raw/main/icons/tic-tac-toe.png",
-      "description": "Classic Tic Tac Toe game. Play with a friend or challenge the computer offline"
-    },
-    {
-      "name": "PdfScanner – Scan to PDF",
-      "package": "com.appora.pdfscanner",
-      "icon": "https://github.com/dark-Invader/appora-directory/raw/main/icons/pdf_scanner.png",
-      "description": "Scan documents, auto-detect edges, crop, enhance & create multi-page PDFs."
-    },
-    {
-      "name": "Ultra Unit Converter",
-      "package": "com.appora.unitconverter",
-      "icon": "https://github.com/dark-Invader/appora-directory/raw/main/icons/unit_calculator.png",
-      "description": "Convert any unit instantly. Fast, accurate & easy — all units in one app."
-    },
    {
       "name": "Internet Speed Test",
       "package": "com.appora.internetspeed",
       "icon": "https://raw.githubusercontent.com/dark-Invader/appora-directory/main/icons/internet_speed_test.png",
       "description": "Test your WiFi & mobile speed instantly. Check download, upload, ping & more!"
-    },{
-      "name": "Fast QR Scanner & Barcode",
-      "package": "com.appora.qrscanner",
-      "icon": "https://github.com/dark-Invader/appora-directory/raw/main/icons/qr_code_icon.png",
-      "description": "Fast QR & barcode scanner. Scan, generate and share codes instantly."
     },
      {
       "name": "Panchang & Muhurat",
@@ -122,34 +87,10 @@
       "description": "Simple age calculator with birthday countdown & total days lived."
     },
     {
-      "name": "FinUtil",
-      "package": "com.palasha.finutil",
-      "icon": "https://github.com/dark-Invader/appora-directory/raw/main/icons/fin_util.png",
-      "description": "All-in-one finance tools – EMI, SIP, and personal finance calculators."
-    },
-    {
-      "name": "Jumper Boy",
-      "package": "com.palasha.jumperboyadventures",
-      "icon": "https://raw.githubusercontent.com/dark-Invader/appora-directory/main/icons/jumper-boy-icon.png",
-      "description": "Jump, dodge, and survive endless obstacles in this fun arcade game!"
-    },
-    {
       "name": "Basket Ball Shooting",
       "package": "com.palasha.basketballshoot",
       "icon": "https://raw.githubusercontent.com/dark-Invader/appora-directory/main/icons/basketball.png",
       "description": "Swipe, shoot, and score in this addictive basketball game."
-    },
-    {
-      "name": "⚽ Football Worldcup 2026 Schedule",
-      "package": "com.appora.footballschedule",
-      "icon": "https://github.com/dark-Invader/appora-directory/raw/main/icons/worldcup_schedule.png",
-      "description": "Never miss a match — get fixtures, kickoff times & tournament updates."
-    },
-    {
-      "name": "World Cup Kickoff Time Converter",
-      "package": "com.appora.kickofftimeconverter",
-      "icon": "https://github.com/dark-Invader/appora-directory/raw/main/icons/worldcup_time_converter.png",
-      "description": "Convert FIFA World Cup match time to your local timezone instantly"
     }
   ]
 }
